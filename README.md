@@ -9,7 +9,7 @@ Whenever code changes are pushed to the GitHub repository, GitHub Actions automa
 ## Architecture Diagram
 ![Architecture Diagram](architecture.png)
 
-The objective is to automate the application deployment process without manually updating the container image or redeploying the application.
+The objective is to automate the application deployment process without manually updating the container image or redeploying the application...
 
 ## Architecture
 
