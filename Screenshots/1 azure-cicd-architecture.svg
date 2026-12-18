@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="915" viewBox="0 0 1520 915" font-family="Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="mn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F2937"/></marker><marker id="mo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#EF6C00"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6B7280"/></marker></defs>
+<rect width="1520" height="915" fill="#fff"/>
+<text x="40" y="60" font-size="38" font-weight="800" fill="#1F2937" text-anchor="start">Event-Driven CI/CD on Azure</text>
+<text x="40" y="92" font-size="18" font-weight="400" fill="#6B7280" text-anchor="start">GitHub Actions · Azure Container Registry · Event Grid · Function App · Container Apps · Managed Identity + RBAC</text>
+<rect x="290" y="110" width="1200" height="730" rx="10" fill="#F8FAFC" stroke="#1F2937" stroke-width="2.5"/>
+<text x="310" y="138" font-size="15" font-weight="700" fill="#1F2937" text-anchor="start">Microsoft Azure</text>
+<rect x="320" y="150" width="1150" height="670" rx="14" fill="none" stroke="#0EA5A4" stroke-width="2.5"/>
+<text x="340" y="176" font-size="15" font-weight="700" fill="#0E9594" text-anchor="start">Resource group · single subscription</text>
+<rect x="660" y="190" width="785" height="280" rx="14" fill="none" stroke="#0078D4" stroke-width="2.5"/>
+<text x="680" y="216" font-size="15" font-weight="700" fill="#0078D4" text-anchor="start">Container Apps environment</text>
+<rect x="685" y="235" width="735" height="215" rx="14" fill="none" stroke="#0078D4" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="705" y="260" font-size="14" font-weight="700" fill="#005A9E" text-anchor="start">Container App · always runs the latest image</text>
+<rect x="660" y="596" width="795" height="204" rx="14" fill="none" stroke="#E91E8C" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="680" y="780" font-size="15" font-weight="700" fill="#E91E8C" text-anchor="start">CI/CD · redeploy on every image push</text>
+<rect x="25" y="500" width="230" height="265" rx="14" fill="none" stroke="#24292F" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="45" y="526" font-size="15" font-weight="700" fill="#24292F" text-anchor="start">GitHub</text>
+<rect x="40" y="280" width="200" height="80" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="56" y="298.0" width="44" height="44" rx="10" fill="#6B7280"/>
+<text x="78" y="325.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">USR</text>
+<text x="112" y="321.0" font-size="16" font-weight="700" fill="#1F2937">Users</text>
+<text x="112" y="340.0" font-size="12.5" fill="#6B7280">Browser</text>
+<rect x="40" y="535" width="200" height="78" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="56" y="552.0" width="44" height="44" rx="10" fill="#24292F"/>
+<text x="78" y="579.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">GH</text>
+<text x="112" y="575.0" font-size="15" font-weight="700" fill="#1F2937">GitHub repo</text>
+<text x="112" y="594.0" font-size="12.5" fill="#6B7280">git push from developer</text>
+<rect x="40" y="660" width="200" height="78" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="56" y="677.0" width="44" height="44" rx="10" fill="#2088FF"/>
+<text x="78" y="704.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">GA</text>
+<text x="112" y="700.0" font-size="15" font-weight="700" fill="#1F2937">GitHub Actions</text>
+<text x="112" y="719.0" font-size="12.5" fill="#6B7280">docker build + push</text>
+<rect x="345" y="372" width="270" height="178" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<text x="362" y="402" font-size="16" font-weight="700" fill="#1F2937" text-anchor="start">Security</text>
+<text x="362" y="430" font-size="12.5" font-weight="400" fill="#1F2937" text-anchor="start">• GitHub login: OIDC federated creds</text>
+<text x="362" y="456" font-size="12.5" font-weight="400" fill="#1F2937" text-anchor="start">• GitHub app: AcrPush on ACR</text>
+<text x="362" y="482" font-size="12.5" font-weight="400" fill="#1F2937" text-anchor="start">• Function: system-assigned identity</text>
+<text x="362" y="508" font-size="12.5" font-weight="400" fill="#1F2937" text-anchor="start">• Function: Container Apps Contributor</text>
+<text x="362" y="534" font-size="12.5" font-weight="400" fill="#1F2937" text-anchor="start">• Subscription ID set as env variable</text>
+<rect x="345" y="568" width="270" height="74" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="361" y="583.0" width="44" height="44" rx="10" fill="#00B294"/>
+<text x="383" y="610.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ID</text>
+<text x="417" y="606.0" font-size="16" font-weight="700" fill="#1F2937">Entra ID app</text>
+<text x="417" y="625.0" font-size="12.5" fill="#6B7280">OIDC · AcrPush role</text>
+<rect x="705" y="280" width="260" height="80" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="721" y="298.0" width="44" height="44" rx="10" fill="#00A3A1"/>
+<text x="743" y="325.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">IN</text>
+<text x="777" y="321.0" font-size="16" font-weight="700" fill="#1F2937">Ingress</text>
+<text x="777" y="340.0" font-size="12.5" fill="#6B7280">HTTPS endpoint</text>
+<rect x="1030" y="280" width="370" height="80" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="1046" y="298.0" width="44" height="44" rx="10" fill="#5C2D91"/>
+<text x="1068" y="325.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CA</text>
+<text x="1102" y="314.0" font-size="16" font-weight="700" fill="#1F2937">Container App</text>
+<text x="1102" y="333.0" font-size="12.5" fill="#6B7280">New revision with latest image</text>
+<text x="1102" y="349.0" font-size="12.5" fill="#6B7280">Image pulled from ACR</text>
+<rect x="685" y="656" width="220" height="88" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="701" y="678.0" width="44" height="44" rx="10" fill="#0078D4"/>
+<text x="723" y="705.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">ACR</text>
+<text x="757" y="694.0" font-size="17" font-weight="700" fill="#1F2937">Registry</text>
+<text x="757" y="713.0" font-size="12.5" fill="#6B7280">Azure Container Registry</text>
+<text x="757" y="729.0" font-size="12.5" fill="#6B7280">Docker images</text>
+<rect x="950" y="656" width="220" height="88" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="966" y="678.0" width="44" height="44" rx="10" fill="#E91E8C"/>
+<text x="988" y="705.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">EG</text>
+<text x="1022" y="694.0" font-size="17" font-weight="700" fill="#1F2937">Event Grid</text>
+<text x="1022" y="713.0" font-size="12.5" fill="#6B7280">ACR system topic</text>
+<text x="1022" y="729.0" font-size="12.5" fill="#6B7280">Image push event</text>
+<rect x="1215" y="656" width="220" height="88" rx="12" fill="#fff" stroke="#DDE2E8" stroke-width="1.5"/>
+<rect x="1231" y="678.0" width="44" height="44" rx="10" fill="#EF6C00"/>
+<text x="1253" y="705.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">FN</text>
+<text x="1287" y="694.0" font-size="17" font-weight="700" fill="#1F2937">Function App</text>
+<text x="1287" y="713.0" font-size="12.5" fill="#6B7280">Premium plan</text>
+<text x="1287" y="729.0" font-size="12.5" fill="#6B7280">Managed identity</text>
+<polyline points="240,320 703,320" fill="none" stroke="#1F2937" stroke-width="2.5" marker-end="url(#mn)"/>
+<text x="440" y="308" font-size="14" font-weight="700" fill="#1F2937" text-anchor="middle">HTTPS</text>
+<polyline points="965,320 1028,320" fill="none" stroke="#1F2937" stroke-width="2.5" marker-end="url(#mn)"/>
+<polyline points="140,613 140,658" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#mo)"/>
+<polyline points="240,700 683,700" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#mo)"/>
+<text x="460" y="688" font-size="14" font-weight="700" fill="#EF6C00" text-anchor="middle">docker push</text>
+<polyline points="905,700 948,700" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#mo)"/>
+<polyline points="1170,700 1213,700" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#mo)"/>
+<polyline points="1325,656 1325,472" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#mo)"/>
+<text x="1313" y="560" font-size="14" font-weight="700" fill="#EF6C00" text-anchor="end">Update container image</text>
+<polyline points="795,656 795,472" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#mg)"/>
+<text x="807" y="560" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">pulls image</text>
+<polyline points="240,676 305,676 305,605 343,605" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#mg)"/>
+<text x="320" y="654" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">OIDC login</text>
+<polyline points="40,878 100,878" fill="none" stroke="#1F2937" stroke-width="2.5" marker-end="url(#mn)"/>
+<text x="112" y="883" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">request traffic</text>
+<polyline points="270,878 330,878" fill="none" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#mo)"/>
+<text x="342" y="883" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">deploy pipeline</text>
+<polyline points="510,878 570,878" fill="none" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#mg)"/>
+<text x="582" y="883" font-size="14" font-weight="400" fill="#1F2937" text-anchor="start">config / runtime pulls</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0OGMzOGE4OS0xODk0LTRkYjgtOTM3Yy04OTA3MjhiZDk4YjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNYouAVNPndMFQUIZwFgz/YAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphMzQ5YjI3My04ZjU4LTQwYWEtYjJkZS0yYzRhMWJiMzQzYzZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/xGKK4DzP6VT3eWGr7H8ZgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg8OvH93EukWyaZwLgivl7qTD/T8Jgti0fOH9xwO2cy1ukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA4ykWlYwu0oRHj8MNmQh6EAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFLQF7BLyfECuFdjzQlI8X2tMHqCNWAbBBicREZ/zsihZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GScyZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ4YzM4YTg5LTE4OTQtNGRiOC05MzdjLTg5MDcyOGJkOThiOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU4YzExY2Q2LWM2MjAtNDExNC1hMGZjLTcyM2ViMzhiNjAzNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDw68f3cS6RbJpnAuCK+XupMP9PwmC2LR84f3HA7ZzLW6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9IbdarcrlY+jjSgGvRUObcftyj0lo9GzOuvPjYPxf/iiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggAcrF9T0CxPkkGuAj0g97y3WgT/fHdheFZ+bWP7Y6PCV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQL4uLfPCj9jRJVem9SdnuG8jbbZ+rwcNcBRm5yu3+L+OgSL3ABEwVecxYZ2zGsj6epqycf1iV584TKx2kraxBVg=</c2pa:manifest></metadata></svg>
